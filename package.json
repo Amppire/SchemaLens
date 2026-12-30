@@ -1,0 +1,19 @@
+{
+  "name": "@amppire/schemalens",
+  "version": "0.1.0",
+  "description": "PostgreSQL migration replay, schema drift detection, and foreign key index auditing",
+  "type": "module",
+  "bin": { "schemalens": "dist/cli.js" },
+  "files": ["dist", "README.md"],
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "build": "tsc",
+    "prepack": "npm run build"
+  },
+  "dependencies": { "pg": "^8.23.1" },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "@types/pg": "^8.23.1",
+    "typescript": "^5.9.3"
+  }
+}
